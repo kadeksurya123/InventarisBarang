@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "729026561824",
+    "project_id": "inventarisbarang-5eeb8",
+    "storage_bucket": "inventarisbarang-5eeb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729026561824:android:f74658521176bbcf417945",
+        "android_client_info": {
+          "package_name": "com.inventaris.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbuHkdwf3eIDoRyxU1iKVmxezCrUgKTBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

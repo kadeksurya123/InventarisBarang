@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.inventaris.app">
+
+    <!-- WAJIB untuk Firebase / internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_placeholder"
+        android:label="Inventaris Barang"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.InventarisBarang">
+
+        <!-- ACTIVITY INVENTARIS -->
+        <activity android:name=".view.AddItemActivity" />
+        <activity android:name=".view.EditItemActivity" />
+        <activity android:name=".view.ItemListActivity" />
+        <activity android:name=".view.RegisterActivity" />
+
+        <!-- HALAMAN KIRIM LINK OTP VIA EMAIL -->
+        <activity android:name=".view.LoginEmailOtpActivity" />
+
+        <!-- HANDLER LINK OTP (DEEP LINK) -->
+        <activity
+            android:name=".view.OtpHandlerActivity"
+            android:exported="true">
+
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <!-- HARUS SAMA DENGAN DOMAIN DI FIREBASE DYNAMIC LINKS -->
+                <!-- Kalau di Firebase kamu pakai domain lain, ganti baris host di bawah -->
+                <data
+                    android:scheme="https"
+                    android:host="appinventaris.page.link"
+                    android:pathPrefix="/login" />
+            </intent-filter>
+        </activity>
+
+        <!-- LOGIN BIASA (SEKALIGUS LAUNCHER APP) -->
+        <activity
+            android:name=".view.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

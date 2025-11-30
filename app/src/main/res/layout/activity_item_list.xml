@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_homee">
+
+    <!-- BAR ATAS: salam + tombol logout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Salam -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvWelcome1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="35dp"
+                android:text="Selamat"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/tvWelcome2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Datang Kembali"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Tombol Logout (tetap Button, tapi tampil seperti icon) -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="25dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="35dp"
+            android:layout_gravity="end"
+
+            android:background="@drawable/ic_logout"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+
+            android:text=""
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp" />
+
+
+    </LinearLayout>
+
+    <!-- Tombol Tambah Barang -->
+    <Button
+        android:id="@+id/btnTambahBarang"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="44dp"
+        android:background="@drawable/bg_btn_tambah"
+        android:backgroundTint="@null"
+        app:backgroundTint="@null"
+        android:text="＋   Tambah Barang"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF" />
+
+    <!-- Label Daftar Barang -->
+    <TextView
+        android:id="@+id/tvDaftarBarang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Daftar Barang"
+        android:textSize="16sp"
+        android:textColor="#000000" />
+
+    <!-- List Barang -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvItems"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

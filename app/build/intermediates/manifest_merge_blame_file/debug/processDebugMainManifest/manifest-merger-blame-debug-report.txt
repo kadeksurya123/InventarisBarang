@@ -1,0 +1,436 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.inventaris.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- WAJIB untuk Firebase / internet -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:6:5-67
+12-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:7:5-79
+13-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+14-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\ca6dfb8d7372685867b2e626af3edfde\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:5-98
+14-->[com.google.android.recaptcha:recaptcha:18.5.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\ca6dfb8d7372685867b2e626af3edfde\transformed\recaptcha-18.5.1\AndroidManifest.xml:9:22-95
+15
+16    <permission
+16-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+17        android:name="com.inventaris.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.inventaris.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:9:5-55:19
+23        android:allowBackup="true"
+23-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\121decc8b246776df8df3eae638e0ff3\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:icon="@drawable/ic_placeholder"
+27-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:11:9-48
+28        android:label="Inventaris Barang"
+28-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:12:9-42
+29        android:supportsRtl="true"
+29-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:13:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.InventarisBarang" >
+31-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:14:9-54
+32
+33        <!-- ACTIVITY INVENTARIS -->
+34        <activity android:name="com.inventaris.app.view.AddItemActivity" />
+34-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:17:9-58
+34-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:17:19-55
+35        <activity android:name="com.inventaris.app.view.EditItemActivity" />
+35-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:18:9-59
+35-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:18:19-56
+36        <activity android:name="com.inventaris.app.view.ItemListActivity" />
+36-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:19:9-59
+36-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:19:19-56
+37        <activity android:name="com.inventaris.app.view.RegisterActivity" />
+37-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:20:9-59
+37-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:20:19-56
+38
+39        <!-- HALAMAN KIRIM LINK OTP VIA EMAIL -->
+40        <activity android:name="com.inventaris.app.view.LoginEmailOtpActivity" />
+40-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:23:9-64
+40-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:23:19-61
+41
+42        <!-- HANDLER LINK OTP (DEEP LINK) -->
+43        <activity
+43-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:26:9-43:20
+44            android:name="com.inventaris.app.view.OtpHandlerActivity"
+44-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:27:13-52
+45            android:exported="true" >
+45-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:28:13-36
+46            <intent-filter android:autoVerify="true" >
+46-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:30:13-42:29
+46-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:30:28-53
+47                <action android:name="android.intent.action.VIEW" />
+47-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:17-69
+47-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:25-66
+48
+49                <category android:name="android.intent.category.DEFAULT" />
+49-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:17-76
+49-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:27-73
+50                <category android:name="android.intent.category.BROWSABLE" />
+50-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:17-78
+50-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:27-75
+51
+52                <!-- HARUS SAMA DENGAN DOMAIN DI FIREBASE DYNAMIC LINKS -->
+53                <!-- Kalau di Firebase kamu pakai domain lain, ganti baris host di bawah -->
+54                <data
+54-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:38:17-41:51
+55                    android:host="appinventaris.page.link"
+55-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:40:21-59
+56                    android:pathPrefix="/login"
+56-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:41:21-48
+57                    android:scheme="https" />
+57-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:39:21-43
+58            </intent-filter>
+59        </activity>
+60
+61        <!-- LOGIN BIASA (SEKALIGUS LAUNCHER APP) -->
+62        <activity
+62-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:46:9-53:20
+63            android:name="com.inventaris.app.view.LoginActivity"
+63-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:47:13-47
+64            android:exported="true" >
+64-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:48:13-36
+65            <intent-filter>
+65-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:49:13-52:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:50:17-69
+66-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:50:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:51:17-77
+68-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:51:27-74
+69            </intent-filter>
+70        </activity>
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.inventaris.app.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\7ab477e5327ae23b97d5811a32b4b9bd\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92992047f3fd84fb46c156193dea5851\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92992047f3fd84fb46c156193dea5851\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92992047f3fd84fb46c156193dea5851\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+84                android:value="androidx.startup" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+85        </provider>
+86
+87        <service
+87-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:8:9-14:19
+88            android:name="com.google.firebase.components.ComponentDiscoveryService"
+88-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:9:13-84
+89            android:directBootAware="true"
+89-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+90            android:exported="false" >
+90-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:10:13-37
+91            <meta-data
+91-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:11:13-13:85
+92                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+92-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:12:17-119
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-auth-ktx:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\bea4f9d722eb7ba6fc0d9ba2ac82aaa8\transformed\firebase-auth-ktx-23.1.0\AndroidManifest.xml:13:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:69:13-71:85
+95                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+95-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:70:17-109
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:71:17-82
+97            <meta-data
+97-->[com.google.firebase:firebase-storage-ktx:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\578b7184b513f80653f3cfa00d0aced5\transformed\firebase-storage-ktx-21.0.1\AndroidManifest.xml:12:13-14:85
+98                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+98-->[com.google.firebase:firebase-storage-ktx:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\578b7184b513f80653f3cfa00d0aced5\transformed\firebase-storage-ktx-21.0.1\AndroidManifest.xml:13:17-125
+99                android:value="com.google.firebase.components.ComponentRegistrar" />
+99-->[com.google.firebase:firebase-storage-ktx:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\578b7184b513f80653f3cfa00d0aced5\transformed\firebase-storage-ktx-21.0.1\AndroidManifest.xml:14:17-82
+100            <meta-data
+100-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:30:13-32:85
+101                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+101-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:31:17-118
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:32:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:33:13-35:85
+104                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+104-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:34:17-107
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-storage:21.0.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\2776d7bb0e9f6014a89c06e83db033a8\transformed\firebase-storage-21.0.1\AndroidManifest.xml:35:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\6af7e92fe912e09b9caeba42462e2999\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:12:13-14:85
+107                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+107-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\6af7e92fe912e09b9caeba42462e2999\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:13:17-129
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-firestore-ktx:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\6af7e92fe912e09b9caeba42462e2999\transformed\firebase-firestore-ktx-25.1.1\AndroidManifest.xml:14:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:17:13-19:85
+110                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+110-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:18:17-122
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:19:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:20:13-22:85
+113                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+113-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:21:17-111
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-firestore:25.1.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\5726004ebfdcf55ff47fd920bdbd4c72\transformed\firebase-firestore-25.1.1\AndroidManifest.xml:22:17-82
+115            <meta-data
+115-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:25:13-27:85
+116                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+116-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:26:17-120
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:27:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:28:13-30:85
+119                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+119-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:29:17-117
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\fb9ebc7fbd10867859d8c11d8df8bdd5\transformed\firebase-appcheck-18.0.0\AndroidManifest.xml:30:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92c92701abf8e5bca67efcb7ec9a3cf5\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+122                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+122-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92c92701abf8e5bca67efcb7ec9a3cf5\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\92c92701abf8e5bca67efcb7ec9a3cf5\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+125                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+125-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+127        </service>
+128
+129        <activity
+129-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:29:9-46:20
+130            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+130-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:30:13-80
+131            android:excludeFromRecents="true"
+131-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:31:13-46
+132            android:exported="true"
+132-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:32:13-36
+133            android:launchMode="singleTask"
+133-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:33:13-44
+134            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+134-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:34:13-72
+135            <intent-filter>
+135-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:35:13-45:29
+136                <action android:name="android.intent.action.VIEW" />
+136-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:17-69
+136-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:25-66
+137
+138                <category android:name="android.intent.category.DEFAULT" />
+138-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:17-76
+138-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:27-73
+139                <category android:name="android.intent.category.BROWSABLE" />
+139-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:17-78
+139-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:27-75
+140
+141                <data
+141-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:38:17-41:51
+142                    android:host="firebase.auth"
+142-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:40:21-59
+143                    android:path="/"
+144                    android:scheme="genericidp" />
+144-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:39:21-43
+145            </intent-filter>
+146        </activity>
+147        <activity
+147-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:47:9-64:20
+148            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+148-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:48:13-79
+149            android:excludeFromRecents="true"
+149-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:49:13-46
+150            android:exported="true"
+150-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:50:13-36
+151            android:launchMode="singleTask"
+151-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:51:13-44
+152            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+152-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:52:13-72
+153            <intent-filter>
+153-->[com.google.firebase:firebase-auth:23.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\b85b2a25914b212712a16c6c03539440\transformed\firebase-auth-23.1.0\AndroidManifest.xml:53:13-63:29
+154                <action android:name="android.intent.action.VIEW" />
+154-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:17-69
+154-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:31:25-66
+155
+156                <category android:name="android.intent.category.DEFAULT" />
+156-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:17-76
+156-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:33:27-73
+157                <category android:name="android.intent.category.BROWSABLE" />
+157-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:17-78
+157-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:34:27-75
+158
+159                <data
+159-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:38:17-41:51
+160                    android:host="firebase.auth"
+160-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:40:21-59
+161                    android:path="/"
+162                    android:scheme="recaptcha" />
+162-->E:\InventarisBarang\app\src\main\AndroidManifest.xml:39:21-43
+163            </intent-filter>
+164        </activity>
+165
+166        <service
+166-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+167            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+167-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+168            android:enabled="true"
+168-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+169            android:exported="false" >
+169-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+170            <meta-data
+170-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+171                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+171-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+172                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+172-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+173        </service>
+174
+175        <activity
+175-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+176            android:name="androidx.credentials.playservices.HiddenActivity"
+176-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+177            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+177-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+178            android:enabled="true"
+178-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+179            android:exported="false"
+179-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+180            android:fitsSystemWindows="true"
+180-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+181            android:theme="@style/Theme.Hidden" >
+181-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\051d33c3791f68eef3d76ed296bd4487\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+182        </activity>
+183        <activity
+183-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:23:9-27:75
+184            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+184-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:24:13-93
+185            android:excludeFromRecents="true"
+185-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:25:13-46
+186            android:exported="false"
+186-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:26:13-37
+187            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+187-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:27:13-72
+188        <!--
+189            Service handling Google Sign-In user revocation. For apps that do not integrate with
+190            Google Sign-In, this service will never be started.
+191        -->
+192        <service
+192-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:33:9-37:51
+193            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+193-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:34:13-89
+194            android:exported="true"
+194-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:35:13-36
+195            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+195-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:36:13-107
+196            android:visibleToInstantApps="true" />
+196-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\44b9bbb8ed99a9534aa132f40460ecad\transformed\play-services-auth-21.1.0\AndroidManifest.xml:37:13-48
+197
+198        <activity
+198-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c2c0b6cd75a42ef014099bafdd123940\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+199            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+199-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c2c0b6cd75a42ef014099bafdd123940\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+200            android:exported="false"
+200-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c2c0b6cd75a42ef014099bafdd123940\transformed\play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+201            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+201-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c2c0b6cd75a42ef014099bafdd123940\transformed\play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+202
+203        <provider
+203-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+204            android:name="com.google.firebase.provider.FirebaseInitProvider"
+204-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+205            android:authorities="com.inventaris.app.firebaseinitprovider"
+205-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+206            android:directBootAware="true"
+206-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+207            android:exported="false"
+207-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+208            android:initOrder="100" />
+208-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\f1f12e93b4ddcd59941a22f9d5992dd1\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+209
+210        <meta-data
+210-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\da6101fdd4caa8fda7e985a13f0193f4\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+211            android:name="com.google.android.gms.version"
+211-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\da6101fdd4caa8fda7e985a13f0193f4\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+212            android:value="@integer/google_play_services_version" />
+212-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\da6101fdd4caa8fda7e985a13f0193f4\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+213
+214        <receiver
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+215            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+216            android:directBootAware="false"
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+217            android:enabled="true"
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+218            android:exported="true"
+218-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+219            android:permission="android.permission.DUMP" >
+219-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+220            <intent-filter>
+220-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+221                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+221-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+221-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+222            </intent-filter>
+223            <intent-filter>
+223-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+224                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+224-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+224-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+225            </intent-filter>
+226            <intent-filter>
+226-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+227                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+228            </intent-filter>
+229            <intent-filter>
+229-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+230                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\75a25ebf65c20c52020449e5567dac2c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+231            </intent-filter>
+232        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+233        <activity
+233-->[com.google.android.play:core-common:2.0.3] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c7bf440d7dfe065ebc8eefd225cae70c\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+234            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+234-->[com.google.android.play:core-common:2.0.3] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c7bf440d7dfe065ebc8eefd225cae70c\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
+235            android:exported="false"
+235-->[com.google.android.play:core-common:2.0.3] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c7bf440d7dfe065ebc8eefd225cae70c\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+236            android:stateNotNeeded="true"
+236-->[com.google.android.play:core-common:2.0.3] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c7bf440d7dfe065ebc8eefd225cae70c\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+237            android:theme="@style/Theme.PlayCore.Transparent" />
+237-->[com.google.android.play:core-common:2.0.3] C:\Users\LENOVO\.gradle\caches\9.0-milestone-1\transforms\c7bf440d7dfe065ebc8eefd225cae70c\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+238    </application>
+239
+240</manifest>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- HEADER HIJAU ATAS -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:background="@drawable/bg_register_header">
+
+            <!-- tiga titik -->
+            <TextView
+                android:id="@+id/tvDotsOtp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="28sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp" />
+
+            <!-- ikon close (X), dekoratif -->
+            <TextView
+                android:id="@+id/tvCloseOtp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✕"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="24dp"
+                android:layout_marginTop="24dp" />
+
+            <!-- Teks: Enter your email address. -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="24dp"
+                android:layout_marginBottom="32dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Enter"
+                    android:textColor="#FFFFFF"
+                    android:textSize="32sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="your"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="36sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="email"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="36sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="address."
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="36sp" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- KONTEN: INPUT + INFO + BUTTON -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="48dp">
+
+            <!-- Email -->
+            <EditText
+                android:id="@+id/edtEmailOtp"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_outline_register"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:drawablePadding="8dp"
+                android:textColor="#00352E"
+                android:textColorHint="#AA6C7A80" />
+
+            <!-- Keterangan di bawah kolom email -->
+            <TextView
+                android:id="@+id/tvInfoOtp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Nanti cek email lalu klik linknya untuk login"
+                android:textSize="12sp"
+                android:textColor="#6C7A80" />
+
+            <!-- Tombol Kirim OTP -->
+            <Button
+                android:id="@+id/btnKirimOtpEmail"
+                android:text="Kirim link otp ke email"
+                android:layout_marginTop="32dp"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_btn_register"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

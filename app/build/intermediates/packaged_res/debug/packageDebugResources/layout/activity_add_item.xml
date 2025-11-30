@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_homee">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Judul -->
+        <TextView
+            android:id="@+id/tvTitleTambah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:text="Tambahkan"
+            android:textSize="33sp"
+            android:textStyle="bold"
+            android:textColor="#155B4B"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/tvSubTitleTambah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Barang"
+            android:textSize="29sp"
+            android:textColor="#155B4B"
+            android:gravity="center" />
+
+        <!-- Container hijau (form) -->
+        <LinearLayout
+            android:id="@+id/containerForm"
+            android:layout_width="match_parent"
+            android:layout_height="1000dp"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/bg_add_item_container"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Nama Barang -->
+            <EditText
+                android:id="@+id/edtNama"
+                android:hint="Masukkan nama barang"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="45dp"
+                android:background="@drawable/bg_input_outline"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" />
+
+            <!-- Jumlah -->
+            <EditText
+                android:id="@+id/edtJumlah"
+                android:hint="Jumlah"
+                android:inputType="number"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_outline"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" />
+
+            <!-- Kategori -->
+            <EditText
+                android:id="@+id/edtKategori"
+                android:hint="Kategori"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_outline"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" />
+
+            <!-- Tanggal Masuk -->
+            <EditText
+                android:id="@+id/edtTanggal"
+                android:hint="Tanggal Masuk"
+                android:focusable="false"
+                android:clickable="true"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_outline"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" />
+
+            <!-- Foto + Tombol Pilih Foto -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp">
+
+                <ImageView
+                    android:id="@+id/imgPreview"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_marginStart="30dp"
+                    android:background="@drawable/bg_image_placeholder"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_placeholder" />
+
+                <Button
+                    android:id="@+id/btnPilihFoto"
+                    android:text="Pilih Foto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="56dp"
+                    android:background="@drawable/bg_btn_pilih_foto"
+                    android:backgroundTint="@null"
+                    app:backgroundTint="@null"
+                    android:textAllCaps="false"
+                    android:textColor="#155B4B"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Tombol Simpan -->
+            <Button
+                android:id="@+id/btnSimpanItem"
+                android:text="Simpan"
+                android:layout_marginTop="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_btn_simpan_item"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textColor="#155B4B" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login_image">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Ilustrasi atas -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:background="@drawable/bulet"
+            android:gravity="center"
+            android:layout_marginTop="35dp">
+
+            <ImageView
+                android:id="@+id/imgIllustration"
+                android:layout_width="250dp"
+                android:layout_height="290dp"
+                android:layout_marginTop="32dp"
+                android:contentDescription="Ilustrasi Inventora"
+                android:src="@drawable/ilustrasi" />
+        </LinearLayout>
+
+        <!-- Judul aplikasi -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Inventora"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="#FFC857" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INVENTORY APP"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"
+            android:textColor="#CCFFFFFF" />
+
+        <!-- Form login -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="32dp">
+
+            <EditText
+                android:id="@+id/edtEmail"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/bg_input_outline"
+                android:drawablePadding="8dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF"
+                android:layout_marginTop="1dp"/>
+
+            <EditText
+                android:id="@+id/edtPassword"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/bg_input_outline"
+                android:drawablePadding="8dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#B3FFFFFF" />
+
+            <!-- Tombol Login utama -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:text="Login"
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/bg_btn_main"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:textColor="#2B524A" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvOr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="ATAU"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <!-- Tombol Google -->
+        <Button
+            android:id="@+id/btnLoginGoogle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="25dp"
+            android:text="Login Dengan Google"
+            android:textAllCaps="false"
+            android:background="@drawable/bg_btn_google"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:textColor="#144C43" />
+
+        <!-- Text ATAU -->
+
+        <!-- Tombol OTP -->
+<!--        <Button-->
+<!--            android:id="@+id/btnLoginOtpEmail"-->
+<!--            android:text="Login Via OTP Email"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="48dp"-->
+<!--            android:textAllCaps="false"-->
+<!--            android:background="@drawable/bg_btn_secondary"-->
+<!--            android:backgroundTint="@null"-->
+<!--            app:backgroundTint="@null"-->
+<!--            android:textColor="#144C43" />-->
+
+        <!-- Text: belum punya akun? Register -->
+        <!-- Tetap pakai Button dengan id lama agar logic tidak rusak,
+             tapi tampilannya flat seperti text link -->
+        <Button
+            android:id="@+id/btnGoRegister"
+            android:text="Belum punya akun? Register"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+</ScrollView>

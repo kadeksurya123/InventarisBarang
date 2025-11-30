@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Inventaris Barang</string>
+
+    <!-- ID Web Client untuk Google Sign-In -->
+    <string name="default_web_client_id">
+        729026561824-gj33bbc4fria1prqj3mrrrgeutaii2tq.apps.googleusercontent.com
+    </string>
+</resources>

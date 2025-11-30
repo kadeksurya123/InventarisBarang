@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "729026561824",
+    "project_id": "inventarisbarang-5eeb8",
+    "storage_bucket": "inventarisbarang-5eeb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729026561824:android:f74658521176bbcf417945",
+        "android_client_info": {
+          "package_name": "com.inventaris.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729026561824-p9auddvrjaglhh0f4jtsn0ku220m9usj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inventaris.app",
+            "certificate_hash": "244acfff5530979e625e425067d7cf534f6f4de6"
+          }
+        },
+        {
+          "client_id": "729026561824-gj33bbc4fria1prqj3mrrrgeutaii2tq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbuHkdwf3eIDoRyxU1iKVmxezCrUgKTBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729026561824-gj33bbc4fria1prqj3mrrrgeutaii2tq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
